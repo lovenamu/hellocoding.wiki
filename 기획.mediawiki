@@ -7,9 +7,9 @@
 |[[어서 와, 코딩 세상은 처음이지]]
 |-
 |rowspan="2" style="text-align: center;" middle  |코딩
-|[코딩이란?]
+|[[코딩이란?]]
 |-
-|[안녕, Hello World!]
+|[[안녕, Hello World!]]
 |-
 |rowspan="3"|도구
 |	[[도구랑 친해지기]]
