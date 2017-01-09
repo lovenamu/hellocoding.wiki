@@ -1,0 +1,11 @@
+{|class="wikitable" 
+|-
+! scope="col" style="text-align: center;"| 구분
+! scope="col" style="text-align: center;"| 제목
+|-
+|시경
+|아빠 너무 너무 하고 싶은 게 있어요
+|-
+|아빠
+|뭐야? 게임 하고 싶다고? 너 어제도 게임만 한다고 엄마에게 야단 맞았지?
+|}
