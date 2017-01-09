@@ -2,6 +2,23 @@
 |-
 ! scope="col" style="text-align: center;"| 누구
 ! scope="col" style="text-align: center;"| 이야기
+
+|-   
+|시경
+|
+|-
+|아빠
+|
+|- 
+
+|-   
+|시경
+|
+|-
+|아빠
+|
+|- 
+
 |-
 |시경
 |아빠 너무 너무 하고 싶은 게 있어요
